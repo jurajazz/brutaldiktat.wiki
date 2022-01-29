@@ -1,3 +1,3 @@
 Dizajn
 
-![Geometria](game1/design/geometria.drawio.png)
+![Geometria](https://github.com/jurajazz/brutaldiktat/blob/main/game1/design/geometria.drawio.png)
